@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DeckDuck Settings</title>
+    <link rel="stylesheet" href="./styles/theme.css" />
+    <link rel="stylesheet" href="./styles/options.css" />
+  </head>
+  <body class="deckduck-body">
+    <div id="options-app" class="options-shell">
+      <header class="options-hero">
+        <div>
+          <p class="eyebrow">DeckDuck configuration</p>
+          <h1>Settings and data controls</h1>
+          <p class="options-hero__summary">
+            Keep DeckDuck local-first, polished, and ready for workplace use without hidden traffic.
+          </p>
+        </div>
+        <div class="options-hero__actions">
+          <button type="button" class="ghost-button" data-action="open-newtab">Open new tab</button>
+        </div>
+      </header>
+
+      <main class="options-main">
+        <aside class="options-sidebar" aria-label="Settings navigation">
+          <nav id="settings-nav" class="settings-nav"></nav>
+        </aside>
+
+        <section class="options-content">
+          <div id="settings-status" class="settings-status" aria-live="polite"></div>
+          <div id="settings-panels" class="settings-panels"></div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="options-dialog" class="deckduck-dialog"></dialog>
+    <input id="import-file-input" type="file" accept="application/json,.json" hidden />
+    <input id="wallpaper-file-input" type="file" accept="image/*" hidden />
+
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>

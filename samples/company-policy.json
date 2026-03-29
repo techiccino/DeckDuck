@@ -1,0 +1,92 @@
+{
+  "forceCompanyMode": true,
+  "config": {
+    "version": 1,
+    "banner": {
+      "id": "banner-rollout-week",
+      "text": "Northwind Field Ops is live in DeckDuck. Start in the managed groups for approved internal tools.",
+      "tone": "info",
+      "dismissible": true,
+      "expiresAt": "2026-12-31T23:59:59Z",
+      "ctaLabel": "Open field portal",
+      "ctaUrl": "https://portal.example.com"
+    },
+    "branding": {
+      "companyName": "Northwind Field Ops",
+      "shortName": "NF"
+    },
+    "themeOverrides": {
+      "accentColor": "#0f9fa8",
+      "cardSize": "normal",
+      "density": "cozy"
+    },
+    "groups": [
+      {
+        "id": "managed-start-here",
+        "name": "Start Here",
+        "accentColor": "#0f9fa8",
+        "pinned": true,
+        "locked": true,
+        "cards": [
+          {
+            "id": "managed-field-portal",
+            "title": "Field Portal",
+            "url": "https://portal.example.com",
+            "note": "Daily entry point for announcements, scheduling, and operational tools.",
+            "tag": "Daily",
+            "accentColor": "#0f9fa8",
+            "thumbnailUrl": "images/thumb-portal.svg",
+            "pinned": true,
+            "locked": true,
+            "openMode": "current"
+          },
+          {
+            "id": "managed-calendar",
+            "title": "Team Calendar",
+            "url": "https://calendar.google.com",
+            "note": "Shared rotas, room bookings, and field handoff timing.",
+            "tag": "Daily",
+            "accentColor": "#ec7a56",
+            "thumbnailUrl": "images/thumb-calendar.svg",
+            "pinned": false,
+            "locked": true,
+            "openMode": "current"
+          }
+        ]
+      },
+      {
+        "id": "managed-operations",
+        "name": "Operations",
+        "accentColor": "#c08b2a",
+        "pinned": false,
+        "locked": true,
+        "cards": [
+          {
+            "id": "managed-vpn",
+            "title": "VPN Console",
+            "url": "https://vpn.example.com",
+            "note": "Connection health, device posture, and gateway access.",
+            "tag": "Ops",
+            "accentColor": "#c08b2a",
+            "thumbnailUrl": "images/thumb-admin.svg",
+            "pinned": true,
+            "locked": true,
+            "openMode": "new"
+          },
+          {
+            "id": "managed-docs",
+            "title": "Engineering Docs",
+            "url": "https://developer.mozilla.org",
+            "note": "Reference material, implementation notes, and browser guidance.",
+            "tag": "Docs",
+            "accentColor": "#2b6cb0",
+            "thumbnailUrl": "images/thumb-reference.svg",
+            "pinned": false,
+            "locked": true,
+            "openMode": "new"
+          }
+        ]
+      }
+    ]
+  }
+}

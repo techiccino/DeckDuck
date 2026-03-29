@@ -1,0 +1,20 @@
+{
+  "name": "deckduck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeckDuck is a premium local-first Chrome and Microsoft Edge new-tab extension for workplace launchpads.",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "verify": "npm run typecheck && npm run build",
+    "package:artifacts": "powershell -ExecutionPolicy Bypass -File scripts/package-artifacts.ps1 -Mode all",
+    "package:beta": "powershell -ExecutionPolicy Bypass -File scripts/package-artifacts.ps1 -Mode beta",
+    "package:release": "powershell -ExecutionPolicy Bypass -File scripts/package-artifacts.ps1 -Mode release"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "esbuild": "^0.25.1",
+    "typescript": "^5.8.2"
+  }
+}

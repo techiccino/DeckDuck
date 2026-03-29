@@ -1,0 +1,209 @@
+{
+  "type": "object",
+  "properties": {
+    "forceCompanyMode": {
+      "type": "boolean",
+      "description": "When true, DeckDuck stays in Company mode and hides personal-only company setup controls."
+    },
+    "endpointUrl": {
+      "type": "string",
+      "description": "Optional approved HTTPS endpoint for managed company content."
+    },
+    "allowedOrigins": {
+      "type": "array",
+      "description": "Optional approved HTTPS origins for managed endpoint delivery. If omitted, a policy-managed endpoint is treated as approved by policy.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "config": {
+      "type": "object",
+      "required": [
+        "version"
+      ],
+      "properties": {
+        "version": {
+          "type": "integer",
+          "enum": [
+            1
+          ]
+        },
+        "banner": {
+          "type": "object",
+          "required": [
+            "id",
+            "text",
+            "tone",
+            "dismissible"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string"
+            },
+            "tone": {
+              "type": "string",
+              "enum": [
+                "info",
+                "success",
+                "warning"
+              ]
+            },
+            "dismissible": {
+              "type": "boolean"
+            },
+            "ctaLabel": {
+              "type": "string"
+            },
+            "ctaUrl": {
+              "type": "string"
+            },
+            "expiresAt": {
+              "type": "string"
+            }
+          }
+        },
+        "branding": {
+          "type": "object",
+          "properties": {
+            "companyName": {
+              "type": "string"
+            },
+            "shortName": {
+              "type": "string"
+            },
+            "logoUrl": {
+              "type": "string"
+            }
+          }
+        },
+        "themeOverrides": {
+          "type": "object",
+          "properties": {
+            "accentColor": {
+              "type": "string"
+            },
+            "cardSize": {
+              "type": "string",
+              "enum": [
+                "compact",
+                "normal",
+                "large"
+              ]
+            },
+            "density": {
+              "type": "string",
+              "enum": [
+                "comfortable",
+                "cozy",
+                "compact"
+              ]
+            }
+          }
+        },
+        "wallpaper": {
+          "type": "object",
+          "required": [
+            "imageUrl"
+          ],
+          "properties": {
+            "imageUrl": {
+              "type": "string"
+            },
+            "fit": {
+              "type": "string",
+              "enum": [
+                "cover",
+                "contain",
+                "fill"
+              ]
+            },
+            "blur": {
+              "type": "integer"
+            },
+            "dimness": {
+              "type": "integer"
+            },
+            "overlayOpacity": {
+              "type": "number"
+            }
+          }
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "accentColor": {
+                "type": "string"
+              },
+              "pinned": {
+                "type": "boolean"
+              },
+              "locked": {
+                "type": "boolean"
+              },
+              "cards": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "title",
+                    "url"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "tag": {
+                      "type": "string"
+                    },
+                    "accentColor": {
+                      "type": "string"
+                    },
+                    "thumbnailUrl": {
+                      "type": "string"
+                    },
+                    "pinned": {
+                      "type": "boolean"
+                    },
+                    "locked": {
+                      "type": "boolean"
+                    },
+                    "openMode": {
+                      "type": "string",
+                      "enum": [
+                        "current",
+                        "new"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

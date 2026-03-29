@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "banner": {
+    "id": "banner-q1-update",
+    "text": "Welcome to the Q1 workspace launchpad. Use the Managed group for approved internal resources.",
+    "tone": "info",
+    "dismissible": true,
+    "expiresAt": "2026-12-31T23:59:59Z",
+    "ctaLabel": "Open portal",
+    "ctaUrl": "https://intranet.example.com/portal"
+  },
+  "branding": {
+    "companyName": "Northwind",
+    "shortName": "NW",
+    "logoUrl": "https://intranet.example.com/deckduck/assets/northwind-logo.png"
+  },
+  "themeOverrides": {
+    "accentColor": "#0f9fa8",
+    "cardSize": "normal",
+    "density": "cozy"
+  },
+  "wallpaper": {
+    "imageUrl": "https://intranet.example.com/deckduck/assets/wallpaper.jpg",
+    "fit": "cover",
+    "blur": 6,
+    "dimness": 18,
+    "overlayOpacity": 0.24
+  },
+  "groups": [
+    {
+      "id": "managed-start-here",
+      "name": "Start Here",
+      "accentColor": "#0f9fa8",
+      "pinned": true,
+      "locked": true,
+      "cards": [
+        {
+          "id": "managed-portal",
+          "title": "Employee Portal",
+          "url": "https://intranet.example.com/portal",
+          "note": "Approved entry point for internal tools, policies, and announcements.",
+          "tag": "Essential",
+          "accentColor": "#0f9fa8",
+          "thumbnailUrl": "https://intranet.example.com/deckduck/assets/portal-card.jpg",
+          "pinned": true,
+          "locked": true,
+          "openMode": "current"
+        },
+        {
+          "id": "managed-handbook",
+          "title": "Handbook",
+          "url": "https://intranet.example.com/handbook",
+          "note": "Policies, onboarding, and workplace guidance.",
+          "tag": "Reference",
+          "accentColor": "#2b6cb0",
+          "thumbnailUrl": "https://intranet.example.com/deckduck/assets/handbook-card.jpg",
+          "pinned": false,
+          "locked": true,
+          "openMode": "new"
+        }
+      ]
+    },
+    {
+      "id": "managed-ops",
+      "name": "Operations",
+      "accentColor": "#c08b2a",
+      "pinned": false,
+      "locked": true,
+      "cards": [
+        {
+          "id": "managed-status",
+          "title": "Status Page",
+          "url": "https://intranet.example.com/status",
+          "note": "Service health and incident updates.",
+          "tag": "Ops",
+          "accentColor": "#c08b2a",
+          "thumbnailUrl": "https://intranet.example.com/deckduck/assets/status-card.jpg",
+          "pinned": true,
+          "locked": true,
+          "openMode": "new"
+        },
+        {
+          "id": "managed-vpn",
+          "title": "VPN Console",
+          "url": "https://intranet.example.com/vpn",
+          "note": "Connection health, device posture, and gateway access.",
+          "tag": "Ops",
+          "accentColor": "#3f8f6b",
+          "thumbnailUrl": "https://intranet.example.com/deckduck/assets/vpn-card.jpg",
+          "pinned": false,
+          "locked": true,
+          "openMode": "current"
+        }
+      ]
+    }
+  ]
+}

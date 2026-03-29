@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "banner": {
+    "id": "banner-welcome",
+    "text": "Welcome to the managed company workspace. Start in the approved groups for core tools.",
+    "tone": "info",
+    "dismissible": true,
+    "expiresAt": "2026-12-31T23:59:59Z",
+    "ctaLabel": "Open company portal",
+    "ctaUrl": "https://intranet.example.com/portal"
+  },
+  "branding": {
+    "companyName": "Example Company",
+    "shortName": "EC",
+    "logoUrl": "https://intranet.example.com/deckduck/assets/company-logo.png"
+  },
+  "themeOverrides": {
+    "accentColor": "#0f9fa8",
+    "cardSize": "normal",
+    "density": "cozy"
+  },
+  "wallpaper": {
+    "imageUrl": "https://intranet.example.com/deckduck/assets/wallpaper.jpg",
+    "fit": "cover",
+    "blur": 6,
+    "dimness": 18,
+    "overlayOpacity": 0.24
+  },
+  "groups": [
+    {
+      "id": "managed-start-here",
+      "name": "Start Here",
+      "accentColor": "#0f9fa8",
+      "pinned": true,
+      "locked": true,
+      "cards": [
+        {
+          "id": "managed-portal",
+          "title": "Employee Portal",
+          "url": "https://intranet.example.com/portal",
+          "note": "Approved entry point for internal tools, requests, and announcements.",
+          "tag": "Essential",
+          "thumbnailUrl": "https://intranet.example.com/deckduck/assets/portal-card.jpg",
+          "pinned": true,
+          "locked": true,
+          "openMode": "current"
+        }
+      ]
+    }
+  ]
+}

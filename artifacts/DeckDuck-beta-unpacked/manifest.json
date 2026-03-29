@@ -1,0 +1,39 @@
+﻿{
+    "manifest_version":  3,
+    "name":  "DeckDuck",
+    "short_name":  "DeckDuck",
+    "version":  "1.0.0",
+    "version_name":  "1.0",
+    "description":  "A premium, local-first, enterprise-safe speed dial and new-tab experience for Chrome and Microsoft Edge.",
+    "permissions":  [
+                        "storage",
+                        "bookmarks",
+                        "favicon",
+                        "downloads",
+                        "identity"
+                    ],
+    "optional_host_permissions":  [
+                                      "https://*/*"
+                                  ],
+    "background":  {
+                       "service_worker":  "background.js",
+                       "type":  "module"
+                   },
+    "chrome_url_overrides":  {
+                                 "newtab":  "newtab.html"
+                             },
+    "options_ui":  {
+                       "page":  "options.html",
+                       "open_in_tab":  true
+                   },
+    "storage":  {
+                    "managed_schema":  "managed-storage-schema.json"
+                },
+    "icons":  {
+                  "16":  "icons/deckduck-16.png",
+                  "32":  "icons/deckduck-32.png",
+                  "48":  "icons/deckduck-48.png",
+                  "128":  "icons/deckduck-128.png"
+              },
+    "key":  "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjROIqAmsH0hDBPTO44qDx82kf7U4n1/Tv6EWhY5oTOPp+v484ZPVUBcxUSgndeL87mUqG/F4fudumGTmhwmRlmbPq3xVhPGJgtzMhTtWC99+r3hqdElG250RjSw92Y7SM5FnNF4zyOPRG9kzYicD05IPd7VTQZj8wwr3IqeKD8WtkFITw3ofKBWtNzHzVf/fQGQyAg5S/ioWo+Z5Otq5LET6VvP8/bfWtpYWkD6JwNvmxzJu8sQM/y+C8Gd/g37OZbpt8q9JE0UEwplkqlCOcwiO7gkqJOf8wERRUZq7JVEN09dAf4jS4mIfUMzPrXmXFZH/BuNn9JQuVYDh+pUbgQIDAQAB"
+}

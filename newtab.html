@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DeckDuck</title>
+    <link rel="stylesheet" href="./styles/theme.css" />
+    <link rel="stylesheet" href="./styles/newtab.css" />
+  </head>
+  <body class="deckduck-body">
+    <div id="app" class="page-shell page-shell--newtab">
+      <div class="background-layer">
+        <div class="background-layer__image" id="background-image"></div>
+        <div class="background-layer__mesh"></div>
+        <div class="background-layer__veil" id="background-veil"></div>
+      </div>
+
+      <header class="top-frame">
+        <div class="brand-mark">
+          <div class="brand-mark__badge" id="brand-badge" aria-hidden="true">DD</div>
+          <div class="brand-mark__copy">
+            <p class="eyebrow" id="brand-eyebrow">Work launchpad</p>
+            <h1 id="brand-title">DeckDuck</h1>
+            <p class="brand-mark__subcopy" id="brand-subcopy" hidden></p>
+          </div>
+        </div>
+
+        <form class="spotlight-search" id="quick-search-form" role="search">
+          <label class="sr-only" for="quick-search-input">Search bookmarks</label>
+          <input
+            id="quick-search-input"
+            type="search"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Search DeckDuck or the web"
+          />
+          <button
+            id="palette-shortcut"
+            class="shortcut-pill"
+            type="button"
+            data-action="show-palette"
+            aria-label="Open command palette"
+          >
+            Ctrl/Cmd + K
+          </button>
+        </form>
+
+        <div class="top-actions" id="top-actions">
+          <button type="button" class="ghost-button" data-action="toggle-focus">Focus</button>
+          <button type="button" class="ghost-button" data-action="open-settings">Settings</button>
+          <button type="button" class="primary-button" data-action="new-card">New bookmark</button>
+        </div>
+      </header>
+
+      <section id="search-launchers" class="search-launchers" aria-live="polite"></section>
+
+      <section id="announcement-slot" class="announcement-slot" aria-live="polite"></section>
+
+      <section class="group-rail">
+        <div class="group-rail__main">
+          <div class="group-rail__meta" id="group-meta"></div>
+          <div class="group-rail__body">
+            <div class="group-rail__tabs" id="group-tabs" role="tablist" aria-label="Bookmark groups"></div>
+            <div class="group-rail__stats" id="group-stats" aria-live="polite"></div>
+          </div>
+        </div>
+        <div class="group-rail__toolbar" id="group-toolbar"></div>
+      </section>
+
+      <main class="main-shell">
+        <section id="recent-strip" class="recent-strip"></section>
+        <section id="grid-empty-state" class="grid-empty-state"></section>
+        <section id="card-grid" class="card-grid" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <dialog id="card-editor" class="deckduck-dialog"></dialog>
+    <dialog id="group-editor" class="deckduck-dialog"></dialog>
+    <dialog id="confirm-dialog" class="deckduck-dialog deckduck-dialog--compact"></dialog>
+    <dialog id="command-palette" class="palette-dialog"></dialog>
+    <dialog id="onboarding-dialog" class="deckduck-dialog deckduck-dialog--wide"></dialog>
+
+    <template id="loading-template">
+      <div class="loading-state">
+        <div class="loading-state__pulse"></div>
+        <p>Loading your launchpad...</p>
+      </div>
+    </template>
+
+    <script type="module" src="./newtab.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+﻿DeckDuck beta extension ID:
+hahekknnbihejlggicilbjoamipbicce
+
+OneDrive redirect URI for the beta tester package:
+https://hahekknnbihejlggicilbjoamipbicce.chromiumapp.org/onedrive-sync

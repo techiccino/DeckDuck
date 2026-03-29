@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DeckDuck</title>
+    <meta
+      name="description"
+      content="DeckDuck is a premium, local-first speed dial and new-tab launchpad for Chrome and Microsoft Edge."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="DeckDuck home">
+          <img src="./logo.svg" alt="" width="56" height="56" />
+          <span>
+            <strong>DeckDuck</strong>
+            <small>Local-first new tab launchpad</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./privacy.html">Privacy</a>
+          <a href="./support.html">Support</a>
+          <a href="https://github.com/techiccino/DeckDuck" rel="noreferrer">GitHub</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero__copy">
+            <p class="eyebrow">Chrome and Edge extension</p>
+            <h1>Fast, clean, local-first launchpads for daily work.</h1>
+            <p class="lede">
+              DeckDuck replaces the default new tab page with a premium speed dial built for people who live in browser tabs all day.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="https://github.com/techiccino/DeckDuck" rel="noreferrer">View project</a>
+              <a class="button" href="./privacy.html">Read privacy policy</a>
+            </div>
+            <ul class="hero__chips" aria-label="Highlights">
+              <li>Local-first</li>
+              <li>No analytics</li>
+              <li>Manual OneDrive sync preview</li>
+              <li>Company mode ready</li>
+            </ul>
+          </div>
+          <div class="hero__panel">
+            <div class="panel-card panel-card--search">Search DeckDuck or the web</div>
+            <div class="panel-card panel-card--tabs">
+              <span>Admin</span>
+              <span>Projects</span>
+              <span>Finance</span>
+              <span>Reference</span>
+            </div>
+            <div class="panel-grid">
+              <article class="launch-card" style="--card-tone:#0f9fa8;">
+                <div class="launch-card__media"></div>
+                <div class="launch-card__body">
+                  <span class="launch-card__tag">Pinned</span>
+                  <h2>Employee Portal</h2>
+                  <p>Policies, requests, and internal tools.</p>
+                </div>
+              </article>
+              <article class="launch-card" style="--card-tone:#2f7cf6;">
+                <div class="launch-card__media"></div>
+                <div class="launch-card__body">
+                  <span class="launch-card__tag">Daily</span>
+                  <h2>Team Chat</h2>
+                  <p>Standups, approvals, and quick asks.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-grid">
+          <article class="content-card">
+            <p class="eyebrow">Why DeckDuck</p>
+            <h2>Built for people who want speed without surveillance.</h2>
+            <p>
+              DeckDuck keeps the core experience local by default. Groups, cards, notes, layout choices, wallpapers, and preferences stay in browser extension storage unless you explicitly export or enable a sync option.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <p class="eyebrow">Core features</p>
+            <ul class="feature-list">
+              <li>Responsive top-level groups with drag-and-drop organization</li>
+              <li>Large bookmark cards with thumbnails, favicons, notes, and tags</li>
+              <li>Command palette and local-plus-web search</li>
+              <li>Backup export and restore</li>
+              <li>Optional OneDrive personal sync preview with explicit manual actions</li>
+              <li>Optional managed company content from an approved internal source</li>
+            </ul>
+          </article>
+
+          <article class="content-card">
+            <p class="eyebrow">Privacy promise</p>
+            <ul class="feature-list">
+              <li>No analytics</li>
+              <li>No telemetry</li>
+              <li>No third-party scripts</li>
+              <li>No tracking pixels</li>
+              <li>No hidden background sync</li>
+            </ul>
+            <p><a href="./privacy.html">See the full privacy policy</a></p>
+          </article>
+
+          <article class="content-card">
+            <p class="eyebrow">Support</p>
+            <p>
+              Need help, want to report a bug, or have rollout questions? Use the support page or open an issue on GitHub.
+            </p>
+            <p><a href="./support.html">Open support options</a></p>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
